@@ -4,3 +4,6 @@ https://chatgpt.com/share/6a44ece1-e140-83ee-94da-e647ac202ff9
 
 KNN Mathematical workflow
 https://chatgpt.com/share/6a911de3-6814-83ee-af62-da3169518eee
+
+chat ref for DT Gini and Entroy math's workflow
+https://chatgpt.com/share/6ace0379-fc50-83e8-a2a1-37e3a56b5386
